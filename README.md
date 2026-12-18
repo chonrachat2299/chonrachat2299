@@ -1,8 +1,8 @@
 # Hi, I'm Chonrachat Intarasut (Pond) 👋
 
-### Software Developer | Full-Stack Developer | Backend & Systems Engineer
+### Software Developer | Full-Stack Developer | DevSecOps & Infrastructure Engineer
 
-I'm a Software Developer from Thailand 🇹🇭 who builds scalable web applications, backend systems, APIs, and database-driven platforms.
+I'm a Software Developer from Thailand 🇹🇭 who builds scalable web applications, backend systems, APIs, and database-driven platforms. I also work across DevSecOps and infrastructure, managing servers and their day-to-day operations.
 
 I enjoy solving complex technical problems, improving system performance, maintaining production applications, and continuously learning new technologies. My experience includes online examination systems, registration platforms, payment workflows, administrative systems, and education-related applications.
 
@@ -14,7 +14,8 @@ I enjoy solving complex technical problems, improving system performance, mainta
 - **Backend Development:** Design APIs, business logic, validation, and server-side workflows.
 - **Database Management:** Develop relational database structures, write SQL, and improve query performance.
 - **System Architecture:** Integrate services and build reliable application workflows.
-- **Server & Infrastructure:** Deploy applications, work with Linux environments, and troubleshoot production systems.
+- **DevSecOps:** Apply security-aware practices across development, deployment, and system operations.
+- **Server & Infrastructure:** Manage server environments and operations, deploy applications, and troubleshoot production systems.
 - **System Maintenance:** Debug, monitor, optimize, and maintain live applications.
 
 ---
@@ -58,6 +59,7 @@ I enjoy solving complex technical problems, improving system performance, mainta
 ### Tools & Infrastructure
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
